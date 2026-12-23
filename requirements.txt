@@ -1,0 +1,7 @@
+# Python 3.12. Проверенные в текущей среде версии.
+numpy==2.3.5
+pandas==2.2.3
+pyarrow==25.0.1
+scikit-learn==1.8.0
+scipy==1.17.0
+Pillow==13.0.0

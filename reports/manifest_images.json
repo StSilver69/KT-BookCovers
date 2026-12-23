@@ -1,0 +1,19 @@
+{
+  "source": "https://openlibrary.org",
+  "cover_source": "https://covers.openlibrary.org/b/id/",
+  "snapshot_date": "2026-12-16 (по исходной карточке датасета)",
+  "verified_at": "2026-12-23T12:23:28+03:00",
+  "mode": "local_snapshot_audit",
+  "index_records": 282,
+  "valid_unique_files": 282,
+  "distribution": {
+    "history": 60,
+    "mystery": 57,
+    "poetry": 58,
+    "romance": 49,
+    "science-fiction": 58
+  },
+  "issues": {},
+  "original_download_attempts": null,
+  "note": "Сырьё из предоставленного архива; число сетевых попыток и причины отсева до индекса не подтверждены журналом."
+}
